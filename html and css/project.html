@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shoppilo - Online Shopping</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- 🧭 Navbar -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-red-500">🛍 Shoppilo</h1>
+      <input type="text" placeholder="Search products..." class="w-1/2 px-4 py-2 border rounded-lg focus:outline-none" />
+      <div class="flex gap-4">
+        <a href="#" class="hover:text-red-500">Login</a>
+        <a href="#" class="hover:text-red-500">🛒 Cart (0)</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 🎉 Hero Banner -->
+  <section class="bg-gradient-to-r from-red-400 to-pink-500 text-white py-20 text-center">
+    <h2 class="text-4xl font-bold mb-2">Welcome to Shoppilo</h2>
+    <p class="text-lg">Find the craziest deals and coolest products!</p>
+  </section>
+
+  <!-- 🛒 Featured Products -->
+  <section class="max-w-7xl mx-auto px-4 py-10">
+    <h3 class="text-2xl font-semibold mb-6">🔥 Trending Products</h3>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <!-- Repeat this product card -->
+      <div class="bg-white shadow-md rounded-lg p-4 hover:shadow-lg transition">
+        <img src="https://via.placeholder.com/200" alt="Product" class="rounded mb-4" />
+        <h4 class="font-semibold">Product Name</h4>
+        <p class="text-sm text-gray-600">₹999</p>
+        <button class="mt-2 w-full bg-red-500 text-white py-1 rounded hover:bg-red-600">Add to Cart</button>
+      </div>
+      <!-- Add more product cards... -->
+    </div>
+  </section>
+
+  <!-- 📞 Footer -->
+  <footer class="bg-white text-center py-6 mt-10 border-t">
+    <p class="text-sm text-gray-500">© 2025 Shoppilo. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
